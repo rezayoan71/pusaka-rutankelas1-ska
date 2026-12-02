@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+  <defs>
+    <!-- satu kelopak (menunjuk ke atas) -->
+    <path id="k" d="M0 0 C-6 -6 -7 -19 0 -25 C7 -19 6 -6 0 0Z"/>
+    <g id="bunga">
+      <use href="#k"/>
+      <use href="#k" transform="rotate(90)"/>
+      <use href="#k" transform="rotate(180)"/>
+      <use href="#k" transform="rotate(270)"/>
+    </g>
+  </defs>
+  <!-- bunga utama di tengah -->
+  <use href="#bunga" x="35" y="35" fill="#b89455" fill-opacity=".055"/>
+  <!-- bunga kecil selang-seling di sudut ubin -->
+  <g fill="#b89455" fill-opacity=".032" transform="scale(.6)">
+    <use href="#bunga" x="0" y="0"/>
+    <use href="#bunga" x="116.67" y="0"/>
+    <use href="#bunga" x="0" y="116.67"/>
+    <use href="#bunga" x="116.67" y="116.67"/>
+  </g>
+</svg>
